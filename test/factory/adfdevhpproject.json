@@ -1,0 +1,16 @@
+{
+	"name": "adfdevhpproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d6b23591-e83e-4445-931b-a702f5dbdde5",
+		"tenantId": "3eb06ca1-3830-4677-9727-7a7cc3b11a4c"
+	}
+}
